@@ -11,9 +11,21 @@ winget search Microsoft.PowerShell
 winget install --id Microsoft.PowerShell --source winget
 ```
 
-# Wslをインストールする
-[wslインストール]()
+# Wsl上にUbuntuをインストールする
+[wslインストール](https://learn.microsoft.com/ja-jp/windows/wsl/install)
 
-# Ubuntuをインストールする
+## Ubuntuインストール
+```
+wsl.exe --install Ubuntu-24.04
+```
+※オンラインストアからダウンロードできるディストリビューションを検索するコマンド
+```
+wsl.exe --list --online
+```
+## ホストマシンのwindowsのエクスプローラーからUbuntuのディレクトリにアクセスする
+Ubuntu上で実行する
+```
+explorer.exe .
+```
 
 # Dockerをインストールする
